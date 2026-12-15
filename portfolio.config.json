@@ -1,0 +1,76 @@
+{
+  "identity": {
+    "name": "Alok Verma",
+    "roleTitle": "Designer & Full-Stack Developer",
+    "domain": "m-yself.vercel.app",
+    "location": "Bhopal, IN",
+    "timezone": "Asia/Kolkata"
+  },
+  "about": {
+    "headline": "Design, full-stack systems, and interactive web.",
+    "intro": "Email me, or find me on GitHub, LinkedIn, and X.",
+    "bio": [
+      "I'm a designer and full-stack developer focused on award-worthy digital experiences. I move between pixel-perfect interfaces and robust backend systems, where beautiful design meets clean code.",
+      "The work is inspired by Awwwards-level sites: motion, craft, and the kind of interaction that makes you pause mid-scroll. Code, design, craft, repeat."
+    ],
+    "availability": "Available for design and full-stack projects",
+    "contactLabel": "Email",
+    "contactValue": "alokverma072005@gmail.com",
+    "links": [
+      ["GitHub", "https://github.com/alokverma711"],
+      ["LinkedIn", "https://www.linkedin.com/in/alok-verma-5253b3330/"],
+      ["X", "https://x.com/AlokVerma711"],
+      ["Portfolio", "https://m-yself.vercel.app"]
+    ],
+    "scope": ["Design", "Frontend", "Backend", "WebGL"],
+    "blocks": [
+      ["Stack", ["TypeScript", "React", "Python", "Three.js", "Node.js"]]
+    ]
+  },
+  "projects": [
+    {
+      "slot": "btq",
+      "title": "ORCA",
+      "kind": "Hackathon",
+      "headline": "Multi-agent maritime intelligence for India's coastline.",
+      "desc": "ORCA is a conversational ocean-intelligence platform for Smart India Hackathon 2026, sponsored by ISRO. A LangGraph agent system reads satellite and ocean data through FastAPI and PostGIS so mariners can ask spatial questions in plain language.",
+      "role": "Builder",
+      "tags": ["Python", "LangGraph", "FastAPI"],
+      "captions": ["Agents", "Ocean data"],
+      "url": "https://github.com/alokverma711/ORCA"
+    },
+    {
+      "slot": "shield-tower",
+      "title": "CodeSphere",
+      "kind": "Web app",
+      "headline": "Turn a GitHub repo into an interactive code map.",
+      "desc": "CodeSphere 2.0 parses repositories with tree-sitter, draws dependency and call graphs in React Flow, catalogs API endpoints, and writes AI summaries with Groq so a large codebase can be read without weeks of archaeology.",
+      "role": "Creator",
+      "tags": ["React", "Node.js", "PostgreSQL"],
+      "captions": ["Graph", "Summaries"],
+      "url": "https://github.com/alokverma711/CodeSphere-2.0"
+    },
+    {
+      "slot": "bynar",
+      "title": "Sketch",
+      "kind": "WebGL",
+      "headline": "Personal Three.js sketches and shader studies.",
+      "desc": "A collection of interactive WebGL sketches built with Three.js and GLSL. Each study is a small scene for motion, materials, and the feel of a page rather than a product dashboard.",
+      "role": "Creator",
+      "tags": ["Three.js", "GLSL", "JavaScript"],
+      "captions": ["Scene", "Shaders"],
+      "url": "https://sketch-threejs-six.vercel.app/"
+    },
+    {
+      "slot": "map",
+      "title": "Solar.S",
+      "kind": "WebGL",
+      "headline": "A solar system modeled to real astronomical scale.",
+      "desc": "A Three.js and WebGL solar system with the sun, eight planets, moons, the asteroid belt, and a star field, laid out from real astronomical proportions.",
+      "role": "Creator",
+      "tags": ["Three.js", "WebGL", "JavaScript"],
+      "captions": ["Orbits", "Planets"],
+      "url": "https://space-rouge-one.vercel.app"
+    }
+  ]
+}
